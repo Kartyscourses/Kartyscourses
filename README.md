@@ -1,6 +1,7 @@
 <h1 align="center">Kartys Digital Academy</h1>
 <p align="center"><b>AI, coding and robotics education for Class 1 to 12 · Nagaland, India</b><br>
 by CalistaKartys EdTech Private Limited</p>
+<p align="center">Made by <b>Sagar Ramula</b>: Software Engineering, UI/UX and System Architecture</p>
 
 <p align="center">
   <a href="https://www.kartys.co.in">Website: www.kartys.co.in</a>
