@@ -16,7 +16,8 @@ Free tools for teachers and school labs, made from our own classroom work:
 |---|---|
 | [kartys-robotics-ai-lab](https://github.com/Kartyscourses/kartys-robotics-ai-lab) | Child-safe website for Class 1-8: 27 robotics lessons and an interactive Q-learning maze. |
 
-More are on the way: a free ID card generator, classroom computational thinking activities, an Arduino starter pack for school labs and a timetable scheduler.
+See also our organisation, [Kartys Digital Academy](https://github.com/Kartys-Digital-Academy), for more free tools:
+[computational thinking activities](https://github.com/Kartys-Digital-Academy/kartys-ct-activities), [Arduino lab starter](https://github.com/Kartys-Digital-Academy/kartys-arduino-lab-starter), [ID card generator](https://github.com/Kartys-Digital-Academy/kartys-id-card-generator) and [timetable scheduler](https://github.com/Kartys-Digital-Academy/kartys-timetable-scheduler).
 
 ## How we work
 - Child safety and privacy first: no student data in our open-source projects, no ads, no trackers.
